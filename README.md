@@ -62,7 +62,7 @@ A curated list of awesome things related to [MYDS](https://design.digital.gov.my
 
   | Name | Supported Version | Description |
 | --- | --- | --- |
-| [next](https://github.com/vercel/next.js) | `14.2.15` | xxx |
+| [starter-kit](https://github.com/govtechmy/myds-starter-kit) | `1.0.0` | Vite and React 19 starter with a government portal layout. |
 
 
 ### NextJS
